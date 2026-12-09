@@ -2,7 +2,7 @@
 Generatore di dati sintetici.
 
 L'azienda utilizzata è fittizia: una startup digitale che offre servizi
-(manutenzione, pulizia, consulenza IT, logistica).
+(manutenzione, pulizia, consulenza IT, logistica)
 
 File prodotti (nella cartella data/):
   - raw_customers.csv   : dataset "grezzo", contenente valori mancanti, outlier e duplicati
