@@ -49,10 +49,6 @@ K_MIN, K_MAX = 3, 5
 K_EVAL_RANGE = range(2, 8)  # valori di K provati per il grafico del gomito (intervallo più ampio in modo da osservare meglio la curva)
 N_STABILITY_RUNS = 20  # numero di ripetizioni del K-Means con seed diversi per verificarne la stabilità
 
-
-# --------------------------------------------------------------------------- #
-# 1. Pulizia
-# --------------------------------------------------------------------------- #
 def clean_data(df: pd.DataFrame):
     """Pulizia di base. Restituisce il df pulito e un dizionario con il report delle operazioni effettuate."""
     report = {"righe_iniziali": int(len(df))}
@@ -86,9 +82,6 @@ def clean_data(df: pd.DataFrame):
     return df, report
 
 
-# --------------------------------------------------------------------------- #
-# 3. Valutazione e scelta di K
-# --------------------------------------------------------------------------- #
 def evaluate_k(X_scaled: np.ndarray) -> pd.DataFrame:
     """Esegue il K-Means con diversi valori di K e calcola le metriche di qualità per ciascuno."""
     rows = []
@@ -146,9 +139,6 @@ def choose_k(k_df: pd.DataFrame, forced_k=None):
     return k, motivation
 
 
-# --------------------------------------------------------------------------- #
-# 5. Etichettatura automatica dei segmenti
-# --------------------------------------------------------------------------- #
 def build_label_mapping(centers_scaled: np.ndarray) -> dict:
     """
     Assegna un nome di marketing a ciascun centroide (nello spazio standardizzato)

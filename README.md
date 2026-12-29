@@ -8,7 +8,7 @@ Il progetto consiste in un prototipo di segmentazione dei clienti tramite Machin
 python src/run_all.py
 
 Lo script crea l'ambiente virtuale venv, installa le dipendenze elencate in requirements.txt, genera i dati,
-esegue il clustering e avvia la dashboard. Se dati e modelli sono già presenti, la fase di creazione dell'ambiente viene saltata.
+esegue il clustering e avvia la dashboard. Se dati e modelli sono già presenti, la fase di training viene saltata.
 
 Su Windows è possibile avviare il progetto anche con il file run.bat, che mostra un menu con due opzioni:
 avvio in locale (equivalente al comando precedente) oppure apertura nel browser della versione online dell'applicazione:
