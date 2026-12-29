@@ -1,0 +1,501 @@
+customer_id,true_profile
+CUST-0001,Nuovi
+CUST-0002,Fedeli
+CUST-0003,Campioni
+CUST-0004,Fedeli
+CUST-0005,Fedeli
+CUST-0006,Fedeli
+CUST-0007,Campioni
+CUST-0008,A Rischio
+CUST-0009,Campioni
+CUST-0010,A Rischio
+CUST-0011,Campioni
+CUST-0012,Fedeli
+CUST-0013,Fedeli
+CUST-0014,Fedeli
+CUST-0015,A Rischio
+CUST-0016,Campioni
+CUST-0017,Nuovi
+CUST-0018,Fedeli
+CUST-0019,A Rischio
+CUST-0020,Fedeli
+CUST-0021,Fedeli
+CUST-0022,A Rischio
+CUST-0023,Campioni
+CUST-0024,A Rischio
+CUST-0025,Campioni
+CUST-0026,Nuovi
+CUST-0027,Nuovi
+CUST-0028,Nuovi
+CUST-0029,Nuovi
+CUST-0030,Fedeli
+CUST-0031,Campioni
+CUST-0032,Fedeli
+CUST-0033,A Rischio
+CUST-0034,Fedeli
+CUST-0035,Campioni
+CUST-0036,A Rischio
+CUST-0037,Fedeli
+CUST-0038,Nuovi
+CUST-0039,A Rischio
+CUST-0040,A Rischio
+CUST-0041,Nuovi
+CUST-0042,Fedeli
+CUST-0043,Campioni
+CUST-0044,Fedeli
+CUST-0045,A Rischio
+CUST-0046,Campioni
+CUST-0047,Nuovi
+CUST-0048,Nuovi
+CUST-0049,Fedeli
+CUST-0050,A Rischio
+CUST-0051,A Rischio
+CUST-0052,A Rischio
+CUST-0053,Campioni
+CUST-0054,A Rischio
+CUST-0055,Nuovi
+CUST-0056,Fedeli
+CUST-0057,Campioni
+CUST-0058,Fedeli
+CUST-0059,Nuovi
+CUST-0060,Campioni
+CUST-0061,Campioni
+CUST-0062,Nuovi
+CUST-0063,Fedeli
+CUST-0064,Campioni
+CUST-0065,Campioni
+CUST-0066,Fedeli
+CUST-0067,A Rischio
+CUST-0068,Nuovi
+CUST-0069,Campioni
+CUST-0070,A Rischio
+CUST-0071,Nuovi
+CUST-0072,Fedeli
+CUST-0073,Nuovi
+CUST-0074,Fedeli
+CUST-0075,Nuovi
+CUST-0076,Fedeli
+CUST-0077,A Rischio
+CUST-0078,Nuovi
+CUST-0079,Fedeli
+CUST-0080,A Rischio
+CUST-0081,Fedeli
+CUST-0082,Fedeli
+CUST-0083,Nuovi
+CUST-0084,Fedeli
+CUST-0085,A Rischio
+CUST-0086,Fedeli
+CUST-0087,Fedeli
+CUST-0088,Fedeli
+CUST-0089,Campioni
+CUST-0090,A Rischio
+CUST-0091,Fedeli
+CUST-0092,A Rischio
+CUST-0093,Campioni
+CUST-0094,A Rischio
+CUST-0095,Campioni
+CUST-0096,A Rischio
+CUST-0097,A Rischio
+CUST-0098,Campioni
+CUST-0099,Campioni
+CUST-0100,A Rischio
+CUST-0101,Nuovi
+CUST-0102,Fedeli
+CUST-0103,Campioni
+CUST-0104,Campioni
+CUST-0105,Fedeli
+CUST-0106,Nuovi
+CUST-0107,Fedeli
+CUST-0108,Nuovi
+CUST-0109,Fedeli
+CUST-0110,Fedeli
+CUST-0111,Campioni
+CUST-0112,Campioni
+CUST-0113,Fedeli
+CUST-0114,Campioni
+CUST-0115,Campioni
+CUST-0116,A Rischio
+CUST-0117,A Rischio
+CUST-0118,Nuovi
+CUST-0119,A Rischio
+CUST-0120,A Rischio
+CUST-0121,Fedeli
+CUST-0122,Nuovi
+CUST-0123,A Rischio
+CUST-0124,Fedeli
+CUST-0125,Fedeli
+CUST-0126,Nuovi
+CUST-0127,Fedeli
+CUST-0128,Nuovi
+CUST-0129,Campioni
+CUST-0130,Campioni
+CUST-0131,Campioni
+CUST-0132,Campioni
+CUST-0133,Fedeli
+CUST-0134,Nuovi
+CUST-0135,Campioni
+CUST-0136,Nuovi
+CUST-0137,A Rischio
+CUST-0138,Campioni
+CUST-0139,Fedeli
+CUST-0140,A Rischio
+CUST-0141,Fedeli
+CUST-0142,A Rischio
+CUST-0143,Nuovi
+CUST-0144,Fedeli
+CUST-0145,Fedeli
+CUST-0146,Campioni
+CUST-0147,Nuovi
+CUST-0148,Fedeli
+CUST-0149,Campioni
+CUST-0150,Nuovi
+CUST-0151,Fedeli
+CUST-0152,Nuovi
+CUST-0153,Fedeli
+CUST-0154,Nuovi
+CUST-0155,A Rischio
+CUST-0156,Campioni
+CUST-0157,Nuovi
+CUST-0158,Fedeli
+CUST-0159,Fedeli
+CUST-0160,Campioni
+CUST-0161,A Rischio
+CUST-0162,Fedeli
+CUST-0163,Campioni
+CUST-0164,Campioni
+CUST-0165,Nuovi
+CUST-0166,Fedeli
+CUST-0167,Fedeli
+CUST-0168,Nuovi
+CUST-0169,Nuovi
+CUST-0170,Campioni
+CUST-0171,Fedeli
+CUST-0172,Campioni
+CUST-0173,Fedeli
+CUST-0174,Fedeli
+CUST-0175,A Rischio
+CUST-0176,A Rischio
+CUST-0177,Nuovi
+CUST-0178,Nuovi
+CUST-0179,Campioni
+CUST-0180,Nuovi
+CUST-0181,Fedeli
+CUST-0182,Fedeli
+CUST-0183,Fedeli
+CUST-0184,Campioni
+CUST-0185,Fedeli
+CUST-0186,Campioni
+CUST-0187,Fedeli
+CUST-0188,Fedeli
+CUST-0189,Campioni
+CUST-0190,A Rischio
+CUST-0191,A Rischio
+CUST-0192,Fedeli
+CUST-0193,Fedeli
+CUST-0194,Campioni
+CUST-0195,Fedeli
+CUST-0196,A Rischio
+CUST-0197,Fedeli
+CUST-0198,A Rischio
+CUST-0199,Fedeli
+CUST-0200,Fedeli
+CUST-0201,Nuovi
+CUST-0202,Campioni
+CUST-0203,A Rischio
+CUST-0204,A Rischio
+CUST-0205,A Rischio
+CUST-0206,Campioni
+CUST-0207,A Rischio
+CUST-0208,Nuovi
+CUST-0209,Campioni
+CUST-0210,A Rischio
+CUST-0211,Campioni
+CUST-0212,A Rischio
+CUST-0213,A Rischio
+CUST-0214,Fedeli
+CUST-0215,Campioni
+CUST-0216,Nuovi
+CUST-0217,Fedeli
+CUST-0218,Nuovi
+CUST-0219,Nuovi
+CUST-0220,A Rischio
+CUST-0221,Nuovi
+CUST-0222,A Rischio
+CUST-0223,Nuovi
+CUST-0224,A Rischio
+CUST-0225,Campioni
+CUST-0226,A Rischio
+CUST-0227,Fedeli
+CUST-0228,Campioni
+CUST-0229,A Rischio
+CUST-0230,Fedeli
+CUST-0231,Fedeli
+CUST-0232,Nuovi
+CUST-0233,Campioni
+CUST-0234,Nuovi
+CUST-0235,Campioni
+CUST-0236,Fedeli
+CUST-0237,Fedeli
+CUST-0238,Nuovi
+CUST-0239,Nuovi
+CUST-0240,Nuovi
+CUST-0241,Campioni
+CUST-0242,Fedeli
+CUST-0243,Fedeli
+CUST-0244,Fedeli
+CUST-0245,Fedeli
+CUST-0246,A Rischio
+CUST-0247,Campioni
+CUST-0248,Campioni
+CUST-0249,Nuovi
+CUST-0250,Nuovi
+CUST-0251,Nuovi
+CUST-0252,Fedeli
+CUST-0253,Fedeli
+CUST-0254,Fedeli
+CUST-0255,Nuovi
+CUST-0256,A Rischio
+CUST-0257,A Rischio
+CUST-0258,Campioni
+CUST-0259,Nuovi
+CUST-0260,Campioni
+CUST-0261,Nuovi
+CUST-0262,Fedeli
+CUST-0263,Fedeli
+CUST-0264,Nuovi
+CUST-0265,Nuovi
+CUST-0266,Nuovi
+CUST-0267,Nuovi
+CUST-0268,Campioni
+CUST-0269,Fedeli
+CUST-0270,Fedeli
+CUST-0271,Campioni
+CUST-0272,Fedeli
+CUST-0273,Fedeli
+CUST-0274,Nuovi
+CUST-0275,Fedeli
+CUST-0276,Nuovi
+CUST-0277,Fedeli
+CUST-0278,Nuovi
+CUST-0279,A Rischio
+CUST-0280,Campioni
+CUST-0281,Fedeli
+CUST-0282,Fedeli
+CUST-0283,Nuovi
+CUST-0284,A Rischio
+CUST-0285,Nuovi
+CUST-0286,A Rischio
+CUST-0287,Fedeli
+CUST-0288,A Rischio
+CUST-0289,Campioni
+CUST-0290,Nuovi
+CUST-0291,Nuovi
+CUST-0292,Nuovi
+CUST-0293,Fedeli
+CUST-0294,Campioni
+CUST-0295,Nuovi
+CUST-0296,Fedeli
+CUST-0297,Campioni
+CUST-0298,Campioni
+CUST-0299,A Rischio
+CUST-0300,Nuovi
+CUST-0301,Nuovi
+CUST-0302,Nuovi
+CUST-0303,Nuovi
+CUST-0304,Fedeli
+CUST-0305,Fedeli
+CUST-0306,A Rischio
+CUST-0307,Nuovi
+CUST-0308,Nuovi
+CUST-0309,Nuovi
+CUST-0310,Campioni
+CUST-0311,Nuovi
+CUST-0312,A Rischio
+CUST-0313,A Rischio
+CUST-0314,Nuovi
+CUST-0315,Fedeli
+CUST-0316,Fedeli
+CUST-0317,A Rischio
+CUST-0318,Fedeli
+CUST-0319,Campioni
+CUST-0320,Nuovi
+CUST-0321,Campioni
+CUST-0322,Campioni
+CUST-0323,Campioni
+CUST-0324,Campioni
+CUST-0325,A Rischio
+CUST-0326,A Rischio
+CUST-0327,Campioni
+CUST-0328,Campioni
+CUST-0329,A Rischio
+CUST-0330,Fedeli
+CUST-0331,Fedeli
+CUST-0332,Campioni
+CUST-0333,Nuovi
+CUST-0334,Fedeli
+CUST-0335,Campioni
+CUST-0336,Campioni
+CUST-0337,Campioni
+CUST-0338,A Rischio
+CUST-0339,Nuovi
+CUST-0340,Campioni
+CUST-0341,A Rischio
+CUST-0342,A Rischio
+CUST-0343,Nuovi
+CUST-0344,Nuovi
+CUST-0345,Campioni
+CUST-0346,Fedeli
+CUST-0347,A Rischio
+CUST-0348,A Rischio
+CUST-0349,Nuovi
+CUST-0350,Nuovi
+CUST-0351,Campioni
+CUST-0352,Campioni
+CUST-0353,Fedeli
+CUST-0354,A Rischio
+CUST-0355,Fedeli
+CUST-0356,A Rischio
+CUST-0357,A Rischio
+CUST-0358,Fedeli
+CUST-0359,A Rischio
+CUST-0360,Fedeli
+CUST-0361,Campioni
+CUST-0362,Fedeli
+CUST-0363,Fedeli
+CUST-0364,Fedeli
+CUST-0365,Nuovi
+CUST-0366,Fedeli
+CUST-0367,Nuovi
+CUST-0368,Campioni
+CUST-0369,A Rischio
+CUST-0370,A Rischio
+CUST-0371,Fedeli
+CUST-0372,Campioni
+CUST-0373,Nuovi
+CUST-0374,Campioni
+CUST-0375,Fedeli
+CUST-0376,Nuovi
+CUST-0377,Campioni
+CUST-0378,Nuovi
+CUST-0379,Nuovi
+CUST-0380,Campioni
+CUST-0381,Nuovi
+CUST-0382,Fedeli
+CUST-0383,Campioni
+CUST-0384,Fedeli
+CUST-0385,Fedeli
+CUST-0386,A Rischio
+CUST-0387,Campioni
+CUST-0388,Fedeli
+CUST-0389,Nuovi
+CUST-0390,Nuovi
+CUST-0391,Fedeli
+CUST-0392,A Rischio
+CUST-0393,Campioni
+CUST-0394,Fedeli
+CUST-0395,Fedeli
+CUST-0396,Campioni
+CUST-0397,Nuovi
+CUST-0398,Fedeli
+CUST-0399,A Rischio
+CUST-0400,A Rischio
+CUST-0401,Fedeli
+CUST-0402,Nuovi
+CUST-0403,Nuovi
+CUST-0404,A Rischio
+CUST-0405,A Rischio
+CUST-0406,A Rischio
+CUST-0407,Nuovi
+CUST-0408,A Rischio
+CUST-0409,Nuovi
+CUST-0410,Nuovi
+CUST-0411,Fedeli
+CUST-0412,Campioni
+CUST-0413,Fedeli
+CUST-0414,Nuovi
+CUST-0415,Campioni
+CUST-0416,Fedeli
+CUST-0417,Nuovi
+CUST-0418,Fedeli
+CUST-0419,Nuovi
+CUST-0420,Campioni
+CUST-0421,A Rischio
+CUST-0422,Nuovi
+CUST-0423,Nuovi
+CUST-0424,Fedeli
+CUST-0425,Fedeli
+CUST-0426,Fedeli
+CUST-0427,Fedeli
+CUST-0428,Nuovi
+CUST-0429,Fedeli
+CUST-0430,A Rischio
+CUST-0431,Fedeli
+CUST-0432,Fedeli
+CUST-0433,A Rischio
+CUST-0434,Nuovi
+CUST-0435,A Rischio
+CUST-0436,Nuovi
+CUST-0437,Campioni
+CUST-0438,Campioni
+CUST-0439,Fedeli
+CUST-0440,A Rischio
+CUST-0441,A Rischio
+CUST-0442,Campioni
+CUST-0443,Fedeli
+CUST-0444,A Rischio
+CUST-0445,A Rischio
+CUST-0446,Fedeli
+CUST-0447,Fedeli
+CUST-0448,Nuovi
+CUST-0449,Fedeli
+CUST-0450,Campioni
+CUST-0451,Fedeli
+CUST-0452,Campioni
+CUST-0453,Nuovi
+CUST-0454,Fedeli
+CUST-0455,Fedeli
+CUST-0456,Fedeli
+CUST-0457,Nuovi
+CUST-0458,A Rischio
+CUST-0459,Fedeli
+CUST-0460,Campioni
+CUST-0461,A Rischio
+CUST-0462,Fedeli
+CUST-0463,Campioni
+CUST-0464,A Rischio
+CUST-0465,Nuovi
+CUST-0466,Campioni
+CUST-0467,Campioni
+CUST-0468,Fedeli
+CUST-0469,Nuovi
+CUST-0470,A Rischio
+CUST-0471,Nuovi
+CUST-0472,A Rischio
+CUST-0473,Nuovi
+CUST-0474,Nuovi
+CUST-0475,A Rischio
+CUST-0476,Nuovi
+CUST-0477,Campioni
+CUST-0478,A Rischio
+CUST-0479,Fedeli
+CUST-0480,Fedeli
+CUST-0481,Fedeli
+CUST-0482,A Rischio
+CUST-0483,Fedeli
+CUST-0484,Campioni
+CUST-0485,Fedeli
+CUST-0486,Nuovi
+CUST-0487,A Rischio
+CUST-0488,Fedeli
+CUST-0489,Nuovi
+CUST-0490,Campioni
+CUST-0491,A Rischio
+CUST-0492,Campioni
+CUST-0493,Campioni
+CUST-0494,Nuovi
+CUST-0495,Nuovi
+CUST-0496,Nuovi
+CUST-0497,Fedeli
+CUST-0498,Nuovi
+CUST-0499,Campioni
+CUST-0500,Nuovi

@@ -76,7 +76,7 @@ def main() -> None:
         print("\nPipeline completata. Per la dashboard: streamlit run src/dashboard.py")
         return
     print("\n===================================================")
-    print("   TUTTO PRONTO! Avvio della Dashboard Streamlit...")
+    print("   Avvio della Dashboard Streamlit...")
     print("===================================================\n")
     subprocess.run(
         [python, "-m", "streamlit", "run", str(SCRIPTS / "dashboard.py"), "--browser.gatherUsageStats", "false"],
